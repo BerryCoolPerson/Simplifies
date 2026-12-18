@@ -1,12 +1,12 @@
-# Teach Clearly
+# Simplifies
 
 An AI teaching skill for anyone who has ever read an explanation twice and still wondered, **“How did we get from that step to this one?”**
 
-Teach Clearly asks your AI agent to explain the missing step, keep the example you already understand and use the same words for the same ideas.
+Simplifies asks your AI agent to explain the missing step, keep the example you already understand and use the same words for the same ideas.
 
 ## Try it
 
-> Use $teach-clearly to explain how two people can click Like but the counter only goes up by one.
+> Use $simplifies to explain how two people can click Like but the counter only goes up by one.
 
 **Example answer**
 
@@ -29,13 +29,13 @@ The second click already worked out its answer using 0. It saves that answer wit
 ## Install in Codex
 
 1. Download the repository ZIP from the **Code** menu and extract it.
-2. Copy the entire [teach-clearly folder](skills/teach-clearly) from inside `skills` into your project's `.agents/skills/` folder. Create the folders if needed.
-3. Check that the file path ends in `.agents/skills/teach-clearly/SKILL.md`.
-4. Start a conversation in that project. Type `$teach-clearly` followed by your question.
+2. Copy the entire [simplifies folder](skills/simplifies) from inside `skills` into your project's `.agents/skills/` folder. Create the folders if needed.
+3. Check that the file path ends in `.agents/skills/simplifies/SKILL.md`.
+4. Start a conversation in that project. Type `$simplifies` followed by your question.
 
 For personal use across projects, use `~/.agents/skills/` instead. If you cannot find the skill, restart Codex. See the [Codex skills guide](https://developers.openai.com/codex/skills/).
 
-For another agent that accepts Agent Skills, follow its installation instructions using the same folder. You can also paste the instructions below the front matter in [SKILL.md](skills/teach-clearly/SKILL.md) into a chat.
+For another agent that accepts Agent Skills, follow its installation instructions using the same folder. You can also paste the instructions below the front matter in [SKILL.md](skills/simplifies/SKILL.md) into a chat.
 
 ## Choose how you learn
 

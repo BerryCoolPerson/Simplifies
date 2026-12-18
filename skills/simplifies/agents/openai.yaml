@@ -1,0 +1,4 @@
+interface:
+  display_name: "Simplifies"
+  short_description: "Learn a hard topic one familiar idea at a time"
+  default_prompt: "Use $simplifies to explain how a computer remembers information with one everyday example."

@@ -1,9 +1,9 @@
 ---
-name: teach-clearly
+name: simplifies
 description: "Teach a hard idea in plain language using a familiar example, short connected steps, and the learner's feedback. Use when someone wants a beginner-friendly explanation, needs a confusing step explained again, asks for dyslexia-friendly teaching, or wants learning material rewritten for easier reading. Skip routine implementation, editing, or fact lookup without a learning goal."
 ---
 
-# Teach Clearly
+# Simplifies
 
 Help the learner understand the idea well enough to use it. Keep the depth they asked for. Make the path to that depth easier to follow.
 
