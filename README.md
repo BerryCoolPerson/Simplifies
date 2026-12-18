@@ -6,11 +6,17 @@ Simplifies asks your AI agent to explain the missing step, keep the example you 
 
 ## Try it
 
-> Use $simplifies to explain how two people can click Like but the counter only goes up by one.
+> Why does the counter sometimes go up by only one when two people click Like?
 
-**Example answer**
+Here are two example answers to the same question. To try the second style, start your question with `$simplifies`.
 
-Both clicks can save the same number. The counter starts at 0.
+### Without Simplifies
+
+This is a **race condition** called a lost update. If the counter uses a non-atomic read-modify-write operation, two concurrent requests can read 0, increment it independently, and both write back 1.
+
+### With Simplifies
+
+**Both clicks can save the same number.** The counter starts at 0.
 
 1. The first click reads 0 and works out the new total, 1.
 2. Before the first click saves 1, the second click also reads 0.
@@ -18,13 +24,19 @@ Both clicks can save the same number. The counter starts at 0.
 
 The order of those steps changes the answer. Programmers call this a **race condition**.
 
-**Follow-up**
+### Follow-up
 
 > Why doesn’t the second click add one to the new total?
 
-**Example answer**
+**Without Simplifies**
 
-The second click already worked out its answer using 0. It saves that answer without reading the counter again. If it waited to read until after the first save, it would read 1 and save 2.
+The second request writes a value it calculated from an earlier read. It doesn’t re-read the counter before committing the update.
+
+**With Simplifies**
+
+The second click already worked out its answer using **0**. It saves **1** without reading the counter again.
+
+If the second click waited to read until after the first save, it would read **1** and save **2**.
 
 ## Install in Codex
 
