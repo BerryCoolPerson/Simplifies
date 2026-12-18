@@ -1,0 +1,24 @@
+name: An explanation confused me
+description: Point out a confusing sentence and the step you needed.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Your feedback helps me improve Simplifies. This issue will be public.
+        Please remove names, private code and personal details. You don't need to share a diagnosis.
+  - type: textarea
+    id: sentence
+    attributes:
+      label: Which sentence confused you?
+      description: Quote the sentence or describe it in your own words.
+      placeholder: "The flashlight turns electrical energy into light."
+    validations:
+      required: true
+  - type: textarea
+    id: missing-step
+    attributes:
+      label: Which step felt missing?
+      description: Tell me what you wanted to know before the next sentence.
+      placeholder: "I know what a battery does. What does electrical energy mean?"
+    validations:
+      required: true

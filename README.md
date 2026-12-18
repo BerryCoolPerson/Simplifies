@@ -1,14 +1,24 @@
 # Simplifies
 
-An AI teaching skill for anyone who has ever read an explanation twice and still wondered, **“How did we get from that step to this one?”**
+Simplifies helps an AI agent explain a difficult idea one step at a time.
 
-Simplifies asks your AI agent to explain the missing step, keep the example you already understand and use the same words for the same ideas.
+```sh
+npx skills add BerryCoolPerson/Simplifies
+```
+
+Run this command in your project folder with [Node.js](https://nodejs.org/) installed. If the installer asks, choose your agent and the project folder.
+
+Prefer to copy the files yourself? See [Codex](#install-in-codex) or [Claude Code](#install-in-claude-code).
+
+## Why I made this
+
+An AI used a flashlight to teach me electrical engineering. It kept saying “electrical energy” before explaining what electrical energy meant. I made Simplifies so I could ask about that missing step and keep the same flashlight example.
 
 ## Try it
 
 > Why does the counter sometimes go up by only one when two people click Like?
 
-Here are two example answers to the same question. To try the second style, start your question with `$simplifies`.
+To try this question, start with `$simplifies` in Codex or `/simplifies` in Claude Code. Here are two example answers.
 
 ### Without Simplifies
 
@@ -47,7 +57,17 @@ If the second click waited to read until after the first save, it would read **1
 
 For personal use across projects, use `~/.agents/skills/` instead. If you cannot find the skill, restart Codex. See the [Codex skills guide](https://developers.openai.com/codex/skills/).
 
-For another agent that accepts Agent Skills, follow its installation instructions using the same folder. You can also paste the instructions below the front matter in [SKILL.md](skills/simplifies/SKILL.md) into a chat.
+## Install in Claude Code
+
+1. Open **Code**, choose **Download ZIP** and extract the files.
+2. Find the [simplifies folder](skills/simplifies) inside `skills`. Copy the whole folder to one of these locations. Create the folders if needed.
+   - **One project** — Copy it into `.claude/skills/` inside the project. Check for `.claude/skills/simplifies/SKILL.md`.
+   - **All projects** — Copy it into `~/.claude/skills/` in your home folder. Check for `~/.claude/skills/simplifies/SKILL.md`.
+3. Open Claude Code in your project. Try `/simplifies How does a flashlight work?`
+
+See the [Claude Code skills guide](https://code.claude.com/docs/en/skills).
+
+For another agent that accepts Agent Skills, follow its installation instructions using the same folder.
 
 ## Choose how you learn
 
@@ -60,4 +80,8 @@ The skill contains plain text instructions and optional Codex display settings. 
 
 ## Help improve the skill
 
-Try the [short review exercises](checks.md) with a topic you know. If you share feedback, quote the confusing sentence and describe the step that felt missing. Leave private details out of public feedback.
+Simplifies was **written with dyslexic readers in mind**. If you have dyslexia, I’d especially like to hear which parts you find easy or hard to follow.
+
+Try the [short review exercises](checks.md) or ask about a topic you want to learn. If you get stuck, [share the sentence and the missing step](https://github.com/BerryCoolPerson/Simplifies/issues/new?template=confusing-explanation.yml).
+
+GitHub issues are public. Leave out private details. You don’t need to share a diagnosis.

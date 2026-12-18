@@ -1,6 +1,6 @@
 ---
 name: simplifies
-description: "Teach a hard idea in plain language using a familiar example, short connected steps, and the learner's feedback. Use when someone wants a beginner-friendly explanation, needs a confusing step explained again, asks for dyslexia-friendly teaching, or wants learning material rewritten for easier reading. Skip routine implementation, editing, or fact lookup without a learning goal."
+description: "Teach a hard idea in plain language with one familiar example and short, connected steps. This skill was written with dyslexic readers in mind. Use when someone asks for a beginner-friendly explanation, needs a missing step explained, or wants learning material rewritten for easier reading. Skip routine implementation, editing, or fact lookup without a learning goal."
 ---
 
 # Simplifies
